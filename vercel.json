@@ -1,11 +1,28 @@
 {
   "redirects": [
-    { "source": "/recepten/index.html", "destination": "/recepten/", "permanent": true }
+    {
+      "source": "/recepten/index.html",
+      "destination": "/recepten/",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/$1" },
-    { "source": "/backend", "destination": "/index.html" },
-    { "source": "/backend/(.*)", "destination": "/index.html" },
-    { "source": "/(.*)", "destination": "/index.html" }
-  ]
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    },
+    {
+      "source": "/backend",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/backend/(.*)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "ignoreCommand": "if [ -n \"$VERCEL_GIT_PREVIOUS_SHA\" ] && git cat-file -e \"$VERCEL_GIT_PREVIOUS_SHA^{commit}\" 2>/dev/null; then git diff --quiet \"$VERCEL_GIT_PREVIOUS_SHA\" HEAD -- . \":(exclude)public/recepten/**\"; else exit 1; fi"
 }
