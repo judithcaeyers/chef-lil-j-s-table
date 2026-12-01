@@ -37,6 +37,236 @@ window.RECIPES = [
     "ingredients": [
       {
         "type": "divider",
+        "label": "Groenten & fruit"
+      },
+      {
+        "qty": 1,
+        "unit": "st",
+        "label": "citroen"
+      },
+      {
+        "qty": 5,
+        "unit": "teentjes",
+        "label": "look (ongeveer)"
+      },
+      {
+        "qty": 15,
+        "unit": "g",
+        "label": "verse gember (ongeveer)"
+      },
+      {
+        "type": "divider",
+        "label": "Vlees"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "label": "ontbeende kippendijen"
+      },
+      {
+        "type": "divider",
+        "label": "Zuivel"
+      },
+      {
+        "qty": 75,
+        "unit": "g",
+        "label": "volle Griekse yoghurt"
+      },
+      {
+        "qty": 50,
+        "unit": "g",
+        "label": "ongezouten boter"
+      },
+      {
+        "qty": 75,
+        "unit": "ml",
+        "label": "volle room"
+      },
+      {
+        "type": "divider",
+        "label": "Voorraadkast"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "label": "gepelde tomaten (blik)"
+      },
+      {
+        "qty": 20,
+        "unit": "g",
+        "label": "ongezouten cashewnoten"
+      },
+      {
+        "qty": 0.5,
+        "unit": "el",
+        "label": "neutrale olie"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "suiker (naar smaak)"
+      },
+      {
+        "qty": 50,
+        "unit": "ml",
+        "label": "water"
+      },
+      {
+        "type": "divider",
+        "label": "Kruiden & specerijen"
+      },
+      {
+        "qty": 2,
+        "unit": "tl",
+        "label": "zoet paprikapoeder"
+      },
+      {
+        "qty": 1.5,
+        "unit": "tl",
+        "label": "garam masala"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "komijnpoeder"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "komijnzaad"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "korianderpoeder"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tl",
+        "label": "kurkuma"
+      },
+      {
+        "qty": 3,
+        "unit": "snuifjes",
+        "label": "cayennepeper"
+      },
+      {
+        "qty": 1,
+        "unit": "snuif",
+        "label": "kaneelpoeder"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "groene kardemompeulen"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "kruidnagels"
+      },
+      {
+        "qty": 1,
+        "unit": "st",
+        "label": "laurierblad"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "zout (+ extra naar smaak)"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Mise-en-place",
+        "lines": [
+          "Rasp alle look en gember in één keer. Verdeel over de kommetjes hieronder.",
+          "Hou kip en gekoelde ingrediënten afgedekt in de frigo."
+        ]
+      },
+      {
+        "title": "Eerste marinade",
+        "lines": [
+          "Dep de kip droog en snij in stukken van ± 4 cm.",
+          "Meng met kommetje 1. Laat 20 min marineren in de frigo.",
+          "Giet overtollig vocht af, niet spoelen."
+        ]
+      },
+      {
+        "title": "Tweede marinade",
+        "lines": [
+          "Verwarm de olie zachtjes en haal van het vuur.",
+          "Roer kommetje 3 er 10–15 sec door. Laat afkoelen.",
+          "Meng met kommetje 2. Masseer in de kip.",
+          "Marineer afgedekt in de frigo: minstens 1 uur, liefst 4 uur of een nacht."
+        ]
+      },
+      {
+        "title": "Start de saus",
+        "lines": [
+          "Smelt de boter op middellaag vuur.",
+          "Rooster kommetje 4 gedurende 30–45 sec.",
+          "Voeg kommetje 5 toe en bak 1 min zonder te bruinen."
+        ]
+      },
+      {
+        "title": "Tomatenbasis",
+        "lines": [
+          "Zet het vuur lager. Bak kommetje 6 gedurende 10 sec.",
+          "Voeg onmiddellijk kom 7 toe. Plet de tomaten grof.",
+          "Laat 35–40 min zacht pruttelen met het deksel schuin op de pot. Roer af en toe; voeg zo nodig water toe."
+        ]
+      },
+      {
+        "title": "Mix & zeef",
+        "lines": [
+          "Verwijder laurier, kardemom en kruidnagels.",
+          "Mix 2–3 min tot glad. Duw door een fijne zeef."
+        ]
+      },
+      {
+        "title": "Werk de saus af",
+        "lines": [
+          "Roer kommetje 8 door de saus op laag vuur.",
+          "Verwarm 3–5 min zonder hard te koken. Proef en voeg zo nodig suiker en zout toe."
+        ]
+      },
+      {
+        "title": "Gril de kip",
+        "lines": [
+          "Verwarm de ovengrill op de hoogste stand (± 250 °C).",
+          "Leg de kip met tussenruimte op een ingevet rooster, met een bakplaat eronder.",
+          "Gril 12–18 min en draai halverwege. Zorg voor donkere randjes en een kerntemperatuur van minstens 74 °C."
+        ]
+      },
+      {
+        "title": "Serveer",
+        "lines": [
+          "Voeg de gegrilde kip en eventueel volledig doorgegaarde braadsappen toe aan de saus.",
+          "Laat nog 5 min zacht sudderen. Serveer met rijst en garlic naan."
+        ]
+      }
+    ],
+    "notes": "De dubbele marinade, de donkere grillrandjes en het zeven van de saus maken het verschil. Deze versie gebruikt paprikapoeder en cayenne in plaats van Kashmiri chili; laurier en een snuif kaneel in de saus, zonder kasuri methi. Geen kokosmelk. De tomatensmaak moet volledig ontwikkeld zijn vóór de room erbij gaat.",
+    "type": [
+      "dinner"
+    ],
+    "miseEnPlace": true,
+    "relatedRecipes": [
+      {
+        "slug": "punjabi-samosas",
+        "label": "Punjabi samosa’s"
+      },
+      {
+        "slug": "garlic-naan",
+        "label": "Garlic butter naan"
+      }
+    ],
+    "relatedTitle": "Maak ook bij dit Indiase menu",
+    "menuTip": "Volledig Indiaas menu? Rasp alle look en gember in één keer vóór je de kip aanraakt. Verdeel volgens de hoeveelheden in de drie recepten. Gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
+    "prepIngredients": [
+      {
+        "type": "divider",
         "label": "Apart — kip (in de frigo)"
       },
       {
@@ -253,95 +483,7 @@ window.RECIPES = [
         "unit": "",
         "label": "zout naar smaak"
       }
-    ],
-    "steps": [
-      {
-        "title": "Mise-en-place",
-        "lines": [
-          "Rasp alle look en gember in één keer. Verdeel over de kommetjes hieronder.",
-          "Hou kip en gekoelde ingrediënten afgedekt in de frigo."
-        ]
-      },
-      {
-        "title": "Eerste marinade",
-        "lines": [
-          "Dep de kip droog en snij in stukken van ± 4 cm.",
-          "Meng met kommetje 1. Laat 20 min marineren in de frigo.",
-          "Giet overtollig vocht af, niet spoelen."
-        ]
-      },
-      {
-        "title": "Tweede marinade",
-        "lines": [
-          "Verwarm de olie zachtjes en haal van het vuur.",
-          "Roer kommetje 3 er 10–15 sec door. Laat afkoelen.",
-          "Meng met kommetje 2. Masseer in de kip.",
-          "Marineer afgedekt in de frigo: minstens 1 uur, liefst 4 uur of een nacht."
-        ]
-      },
-      {
-        "title": "Start de saus",
-        "lines": [
-          "Smelt de boter op middellaag vuur.",
-          "Rooster kommetje 4 gedurende 30–45 sec.",
-          "Voeg kommetje 5 toe en bak 1 min zonder te bruinen."
-        ]
-      },
-      {
-        "title": "Tomatenbasis",
-        "lines": [
-          "Zet het vuur lager. Bak kommetje 6 gedurende 10 sec.",
-          "Voeg onmiddellijk kom 7 toe. Plet de tomaten grof.",
-          "Laat 35–40 min zacht pruttelen met het deksel schuin op de pot. Roer af en toe; voeg zo nodig water toe."
-        ]
-      },
-      {
-        "title": "Mix & zeef",
-        "lines": [
-          "Verwijder laurier, kardemom en kruidnagels.",
-          "Mix 2–3 min tot glad. Duw door een fijne zeef."
-        ]
-      },
-      {
-        "title": "Werk de saus af",
-        "lines": [
-          "Roer kommetje 8 door de saus op laag vuur.",
-          "Verwarm 3–5 min zonder hard te koken. Proef en voeg zo nodig suiker en zout toe."
-        ]
-      },
-      {
-        "title": "Gril de kip",
-        "lines": [
-          "Verwarm de ovengrill op de hoogste stand (± 250 °C).",
-          "Leg de kip met tussenruimte op een ingevet rooster, met een bakplaat eronder.",
-          "Gril 12–18 min en draai halverwege. Zorg voor donkere randjes en een kerntemperatuur van minstens 74 °C."
-        ]
-      },
-      {
-        "title": "Serveer",
-        "lines": [
-          "Voeg de gegrilde kip en eventueel volledig doorgegaarde braadsappen toe aan de saus.",
-          "Laat nog 5 min zacht sudderen. Serveer met rijst en garlic naan."
-        ]
-      }
-    ],
-    "notes": "De dubbele marinade, de donkere grillrandjes en het zeven van de saus maken het verschil. Deze versie gebruikt paprikapoeder en cayenne in plaats van Kashmiri chili; laurier en een snuif kaneel in de saus, zonder kasuri methi. Geen kokosmelk. De tomatensmaak moet volledig ontwikkeld zijn vóór de room erbij gaat.",
-    "type": [
-      "dinner"
-    ],
-    "miseEnPlace": true,
-    "relatedRecipes": [
-      {
-        "slug": "punjabi-samosas",
-        "label": "Punjabi samosa’s"
-      },
-      {
-        "slug": "garlic-naan",
-        "label": "Garlic butter naan"
-      }
-    ],
-    "relatedTitle": "Maak ook bij dit Indiase menu",
-    "menuTip": "Volledig Indiaas menu? Rasp alle look en gember in één keer vóór je de kip aanraakt. Verdeel volgens de hoeveelheden in de drie recepten. Gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam."
+    ]
   },
   {
     "slug": "punjabi-samosas",
@@ -370,6 +512,193 @@ window.RECIPES = [
       "citroen"
     ],
     "ingredients": [
+      {
+        "type": "divider",
+        "label": "Groenten, fruit & verse kruiden"
+      },
+      {
+        "qty": 250,
+        "unit": "g",
+        "label": "kruimige aardappelen (geschild gewicht)"
+      },
+      {
+        "qty": 8,
+        "unit": "g",
+        "label": "verse gember"
+      },
+      {
+        "qty": 0.5,
+        "unit": "st",
+        "label": "groene chilipeper"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "citroensap"
+      },
+      {
+        "qty": 2,
+        "unit": "el",
+        "label": "verse koriander"
+      },
+      {
+        "type": "divider",
+        "label": "Diepvries"
+      },
+      {
+        "qty": 50,
+        "unit": "g",
+        "label": "erwtjes"
+      },
+      {
+        "type": "divider",
+        "label": "Voorraadkast"
+      },
+      {
+        "qty": 125,
+        "unit": "g",
+        "label": "tarwebloem"
+      },
+      {
+        "qty": 45,
+        "unit": "g",
+        "label": "ghee (ongeveer)"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "neutrale frituurolie"
+      },
+      {
+        "qty": 40,
+        "unit": "ml",
+        "label": "water"
+      },
+      {
+        "type": "divider",
+        "label": "Kruiden & specerijen"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "komijnzaad"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "korianderzaad"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tl",
+        "label": "venkelzaad"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "garam masala"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tl",
+        "label": "kurkuma"
+      },
+      {
+        "qty": 1,
+        "unit": "snuif",
+        "label": "cayennepeper"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tl",
+        "label": "zout (+ extra naar smaak)"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Mise-en-place",
+        "lines": [
+          "Rasp de gember, snij de chili en hak de koriander.",
+          "Zet de kommetjes hieronder klaar."
+        ]
+      },
+      {
+        "title": "Maak het deeg",
+        "lines": [
+          "Meng kom 1. Wrijf de ghee 3–4 min door de bloem tot vochtig zand.",
+          "Knijptest: een handvol moet een brokje blijven.",
+          "Voeg eerst ongeveer ¾ van het koude water toe, daarna beetje bij beetje.",
+          "Kneed maximaal 1–2 min tot een stevig, niet-kleverig deeg. Dek af en laat 40 min rusten."
+        ]
+      },
+      {
+        "title": "Kook de aardappelen",
+        "lines": [
+          "Kook in gezouten water tot gaar (± 15 min).",
+          "Giet af en laat goed uitdampen."
+        ]
+      },
+      {
+        "title": "Rooster de specerijen",
+        "lines": [
+          "Verhit de ghee voor de vulling op middelhoog vuur.",
+          "Rooster kommetje 2 gedurende 30–45 sec.",
+          "Voeg kommetje 3 toe en bak 30 sec."
+        ]
+      },
+      {
+        "title": "Maak de vulling",
+        "lines": [
+          "Bak de erwtjes (kommetje 4) 2–3 min mee.",
+          "Zet het vuur lager. Roer kommetje 5 er 15 sec door.",
+          "Voeg de aardappelen toe, breek ze grof en bak 3–4 min.",
+          "Haal van het vuur en voeg kommetje 6 toe. Proef. Spreid uit en laat volledig afkoelen."
+        ]
+      },
+      {
+        "title": "Rol het deeg",
+        "lines": [
+          "Verdeel in 3 gelijke bolletjes.",
+          "Rol elk bolletje uit tot een ovaal van ± 18 × 14 cm en 1,5–2 mm dik.",
+          "Snij dwars doormidden: 6 deeglapjes."
+        ]
+      },
+      {
+        "title": "Vul & vouw",
+        "lines": [
+          "Bevochtig de rechte rand met water en vouw tot een kegeltje.",
+          "Druk de naad dicht. Vul met ± 2 el vulling; laat 1 cm vrij.",
+          "Bevochtig de bovenrand, druk dicht en bewaar afgedekt."
+        ]
+      },
+      {
+        "title": "Frituur",
+        "lines": [
+          "Verhit de olie tot 150 °C. Frituur maximaal 3 tegelijk, 10–12 min.",
+          "Verhoog naar 165 °C en frituur nog 3–5 min tot goudbruin.",
+          "Laat uitlekken op een rooster. Serveer warm met chutney."
+        ]
+      }
+    ],
+    "notes": "Voor 2 personen als voorgerecht (6 stuks). Niet te lang kneden, de vulling droog en grof houden en langzaam frituren op 150 °C: zo krijg je de brosse korst. Citroen vervangt het amchur; ajwain is weggelaten.",
+    "type": [
+      "voorgerecht",
+      "tapas"
+    ],
+    "miseEnPlace": true,
+    "relatedRecipes": [
+      {
+        "slug": "butter-chicken",
+        "label": "Butter chicken (Murgh Makhani)"
+      },
+      {
+        "slug": "garlic-naan",
+        "label": "Garlic butter naan"
+      }
+    ],
+    "relatedTitle": "Maak ook bij dit Indiase menu",
+    "menuTip": "Volledig Indiaas menu? Rasp alle look en gember in één keer vóór je de kip aanraakt. Verdeel volgens de hoeveelheden in de drie recepten.",
+    "prepIngredients": [
       {
         "type": "divider",
         "label": "Kom 1 — bloem & zout voor het deeg"
@@ -509,91 +838,7 @@ window.RECIPES = [
         "unit": "",
         "label": "neutrale frituurolie"
       }
-    ],
-    "steps": [
-      {
-        "title": "Mise-en-place",
-        "lines": [
-          "Rasp de gember, snij de chili en hak de koriander.",
-          "Zet de kommetjes hieronder klaar."
-        ]
-      },
-      {
-        "title": "Maak het deeg",
-        "lines": [
-          "Meng kom 1. Wrijf de ghee 3–4 min door de bloem tot vochtig zand.",
-          "Knijptest: een handvol moet een brokje blijven.",
-          "Voeg eerst ongeveer ¾ van het koude water toe, daarna beetje bij beetje.",
-          "Kneed maximaal 1–2 min tot een stevig, niet-kleverig deeg. Dek af en laat 40 min rusten."
-        ]
-      },
-      {
-        "title": "Kook de aardappelen",
-        "lines": [
-          "Kook in gezouten water tot gaar (± 15 min).",
-          "Giet af en laat goed uitdampen."
-        ]
-      },
-      {
-        "title": "Rooster de specerijen",
-        "lines": [
-          "Verhit de ghee voor de vulling op middelhoog vuur.",
-          "Rooster kommetje 2 gedurende 30–45 sec.",
-          "Voeg kommetje 3 toe en bak 30 sec."
-        ]
-      },
-      {
-        "title": "Maak de vulling",
-        "lines": [
-          "Bak de erwtjes (kommetje 4) 2–3 min mee.",
-          "Zet het vuur lager. Roer kommetje 5 er 15 sec door.",
-          "Voeg de aardappelen toe, breek ze grof en bak 3–4 min.",
-          "Haal van het vuur en voeg kommetje 6 toe. Proef. Spreid uit en laat volledig afkoelen."
-        ]
-      },
-      {
-        "title": "Rol het deeg",
-        "lines": [
-          "Verdeel in 3 gelijke bolletjes.",
-          "Rol elk bolletje uit tot een ovaal van ± 18 × 14 cm en 1,5–2 mm dik.",
-          "Snij dwars doormidden: 6 deeglapjes."
-        ]
-      },
-      {
-        "title": "Vul & vouw",
-        "lines": [
-          "Bevochtig de rechte rand met water en vouw tot een kegeltje.",
-          "Druk de naad dicht. Vul met ± 2 el vulling; laat 1 cm vrij.",
-          "Bevochtig de bovenrand, druk dicht en bewaar afgedekt."
-        ]
-      },
-      {
-        "title": "Frituur",
-        "lines": [
-          "Verhit de olie tot 150 °C. Frituur maximaal 3 tegelijk, 10–12 min.",
-          "Verhoog naar 165 °C en frituur nog 3–5 min tot goudbruin.",
-          "Laat uitlekken op een rooster. Serveer warm met chutney."
-        ]
-      }
-    ],
-    "notes": "Voor 2 personen als voorgerecht (6 stuks). Niet te lang kneden, de vulling droog en grof houden en langzaam frituren op 150 °C: zo krijg je de brosse korst. Citroen vervangt het amchur; ajwain is weggelaten.",
-    "type": [
-      "voorgerecht",
-      "tapas"
-    ],
-    "miseEnPlace": true,
-    "relatedRecipes": [
-      {
-        "slug": "butter-chicken",
-        "label": "Butter chicken (Murgh Makhani)"
-      },
-      {
-        "slug": "garlic-naan",
-        "label": "Garlic butter naan"
-      }
-    ],
-    "relatedTitle": "Maak ook bij dit Indiase menu",
-    "menuTip": "Volledig Indiaas menu? Rasp alle look en gember in één keer vóór je de kip aanraakt. Verdeel volgens de hoeveelheden in de drie recepten."
+    ]
   },
   {
     "slug": "garlic-naan",
@@ -622,49 +867,21 @@ window.RECIPES = [
     "ingredients": [
       {
         "type": "divider",
-        "label": "Kom 1 — bloem, bakpoeder & zout"
+        "label": "Groenten & verse kruiden"
       },
       {
-        "qty": 250,
-        "unit": "g",
-        "label": "tarwebloem (liefst T55 of broodbloem)"
+        "qty": 2,
+        "unit": "teentjes",
+        "label": "look"
       },
       {
-        "qty": 0.5,
-        "unit": "tl",
-        "label": "bakpoeder"
-      },
-      {
-        "qty": 4.5,
-        "unit": "g",
-        "label": "zout"
+        "qty": 2,
+        "unit": "el",
+        "label": "verse koriander"
       },
       {
         "type": "divider",
-        "label": "Kommetje 2 — gist & suiker (droog klaarzetten)"
-      },
-      {
-        "qty": 3.5,
-        "unit": "g",
-        "label": "droge gist"
-      },
-      {
-        "qty": 1,
-        "unit": "tl",
-        "label": "suiker"
-      },
-      {
-        "type": "divider",
-        "label": "Apart — melk (pas opwarmen vlak voor het mengen)"
-      },
-      {
-        "qty": 90,
-        "unit": "ml",
-        "label": "volle melk (90–100 ml, naar behoefte)"
-      },
-      {
-        "type": "divider",
-        "label": "Kommetje 3 — yoghurt & olie"
+        "label": "Zuivel"
       },
       {
         "qty": 75,
@@ -672,37 +889,48 @@ window.RECIPES = [
         "label": "volle Griekse yoghurt"
       },
       {
+        "qty": 100,
+        "unit": "ml",
+        "label": "volle melk (90–100 ml nodig)"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "label": "boter"
+      },
+      {
+        "type": "divider",
+        "label": "Bakken & voorraadkast"
+      },
+      {
+        "qty": 250,
+        "unit": "g",
+        "label": "tarwebloem"
+      },
+      {
+        "qty": 3.5,
+        "unit": "g",
+        "label": "droge gist"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "bakpoeder"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "suiker"
+      },
+      {
         "qty": 1,
         "unit": "el",
         "label": "neutrale olie"
       },
       {
-        "type": "divider",
-        "label": "Kommetje 4 — boter & geraspte look (afgedekt in de frigo)"
-      },
-      {
-        "qty": 40,
+        "qty": 4.5,
         "unit": "g",
-        "label": "boter (lookboter)"
-      },
-      {
-        "qty": 2,
-        "unit": "st",
-        "label": "teentjes look, fijn geraspt"
-      },
-      {
-        "type": "divider",
-        "label": "Kommetje 5 — verse koriander & zout voor de lookboter"
-      },
-      {
-        "qty": 2,
-        "unit": "el",
-        "label": "verse koriander, fijngehakt"
-      },
-      {
-        "qty": 1,
-        "unit": "snuif",
-        "label": "zout"
+        "label": "zout (+ een snuif voor de lookboter)"
       }
     ],
     "steps": [
@@ -790,7 +1018,93 @@ window.RECIPES = [
       }
     ],
     "relatedTitle": "Maak ook bij dit Indiase menu",
-    "menuTip": "Volledig Indiaas menu? Rasp alle look en gember in één keer vóór je de kip aanraakt. Verdeel volgens de hoeveelheden in de drie recepten."
+    "menuTip": "Volledig Indiaas menu? Rasp alle look en gember in één keer vóór je de kip aanraakt. Verdeel volgens de hoeveelheden in de drie recepten.",
+    "prepIngredients": [
+      {
+        "type": "divider",
+        "label": "Kom 1 — bloem, bakpoeder & zout"
+      },
+      {
+        "qty": 250,
+        "unit": "g",
+        "label": "tarwebloem (liefst T55 of broodbloem)"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "bakpoeder"
+      },
+      {
+        "qty": 4.5,
+        "unit": "g",
+        "label": "zout"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 2 — gist & suiker (droog klaarzetten)"
+      },
+      {
+        "qty": 3.5,
+        "unit": "g",
+        "label": "droge gist"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "suiker"
+      },
+      {
+        "type": "divider",
+        "label": "Apart — melk (pas opwarmen vlak voor het mengen)"
+      },
+      {
+        "qty": 90,
+        "unit": "ml",
+        "label": "volle melk (90–100 ml, naar behoefte)"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 3 — yoghurt & olie"
+      },
+      {
+        "qty": 75,
+        "unit": "g",
+        "label": "volle Griekse yoghurt"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "neutrale olie"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 4 — boter & geraspte look (afgedekt in de frigo)"
+      },
+      {
+        "qty": 40,
+        "unit": "g",
+        "label": "boter (lookboter)"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "teentjes look, fijn geraspt"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 5 — verse koriander & zout voor de lookboter"
+      },
+      {
+        "qty": 2,
+        "unit": "el",
+        "label": "verse koriander, fijngehakt"
+      },
+      {
+        "qty": 1,
+        "unit": "snuif",
+        "label": "zout"
+      }
+    ]
   },
   {
     "slug": "pita-falafel-geroosterde-aubergine",
