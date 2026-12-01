@@ -127,37 +127,6 @@ function renderRecipe(recipe) {
 
   const ingList = document.getElementById("ing-list");
   if (!ingList) return;
-  if (recipe.miseEnPlace) {
-    const heading = ingList.closest(".ingredients")?.querySelector(".section-title");
-    if (heading) heading.textContent = "Ingrediënten & mise-en-place";
-    const intro = document.createElement("p");
-    intro.textContent = "Zet alles vooraf klaar. De ingrediënten binnen elk kommetje mogen samen, tenzij anders vermeld.";
-    intro.style.margin = "0 0 14px";
-    intro.style.fontSize = "15px";
-    ingList.before(intro);
-  }
-  const toolbar = document.createElement("div");
-  Object.assign(toolbar.style, {display:"flex", justifyContent:"space-between", alignItems:"center", gap:"8px", margin:"0 0 12px", fontSize:"13px"});
-  const progress = document.createElement("span");
-  progress.setAttribute("aria-live","polite");
-  const reset = document.createElement("button");
-  reset.type = "button";
-  reset.textContent = "Opnieuw";
-  Object.assign(reset.style, {background:"transparent", color:"inherit", border:"1px solid var(--hair)", padding:"5px 9px", cursor:"pointer"});
-  toolbar.append(progress, reset);
-  ingList.before(toolbar);
-  function refreshChecklist() {
-    const boxes = [...ingList.querySelectorAll(".ingredient-check")];
-    const count = boxes.filter(box => box.checked).length;
-    progress.textContent = count + " van " + boxes.length + " klaargezet";
-    reset.disabled = count === 0;
-  }
-  reset.addEventListener("click", () => {
-    ingList.querySelectorAll(".ingredient-check").forEach(box => {
-      box.checked = false;
-      box.dispatchEvent(new Event("change"));
-    });
-  });
   (recipe.ingredients || []).forEach(item => {
     if (item?.type === "divider") {
       const divider = document.createElement("li");
@@ -191,33 +160,114 @@ function renderRecipe(recipe) {
       label.className = "ingredient-name";
     }
     label.textContent = item?.label ?? "";
-    const checkbox = document.createElement("input");
-    checkbox.type = "checkbox";
-    checkbox.className = "ingredient-check";
-    checkbox.setAttribute("aria-label", (item?.label || "Ingrediënt") + " klaargezet");
-    Object.assign(checkbox.style, {width:"18px",height:"18px",margin:"3px 0 0",accentColor:"var(--ink)",cursor:"pointer"});
-    li.style.gridTemplateColumns = "20px minmax(52px,auto) minmax(0,1fr)";
-    checkbox.addEventListener("change", () => {
-      [qty,label].forEach(el => {el.style.textDecoration = checkbox.checked ? "line-through" : ""; el.style.opacity = checkbox.checked ? "0.55" : "";});
-      refreshChecklist();
-    });
-    li.append(checkbox, qty, label);
+    li.append(qty, label);
     ingList.appendChild(li);
   });
-  refreshChecklist();
 
   const stepList = document.getElementById("step-list");
-  (recipe.steps || []).forEach(text => {
+  const prepChecks = [];
+  const stepChecks = [];
+  let prepStepCheck = null;
+  let stepProgress, stepReset;
+
+  function updateStepProgress() {
+    if (stepProgress) stepProgress.textContent = stepChecks.filter(box => box.checked).length + " van " + stepChecks.length + " stappen klaar";
+    if (stepReset) stepReset.disabled = ![...stepChecks, ...prepChecks].some(box => box.checked);
+  }
+  function markStep(box, done) {
+    box.checked = done;
+    box.closest(".step").classList.toggle("step-done", done);
+  }
+  function markPrep(box, done) {
+    box.checked = done;
+    box.closest(".prep-group").classList.toggle("prep-done", done);
+  }
+  if (stepList) {
+    const heading = document.createElement("h2");
+    heading.className = "section-title";
+    heading.textContent = "Bereiding";
+    const controls = document.createElement("div");
+    controls.className = "step-controls";
+    stepProgress = document.createElement("span");
+    stepProgress.setAttribute("aria-live", "polite");
+    stepReset = document.createElement("button");
+    stepReset.type = "button";
+    stepReset.textContent = "Opnieuw";
+    stepReset.addEventListener("click", () => {
+      stepChecks.forEach(box => markStep(box, false));
+      prepChecks.forEach(box => markPrep(box, false));
+      updateStepProgress();
+    });
+    controls.append(stepProgress, stepReset);
+    stepList.before(heading, controls);
+  }
+  (recipe.steps || []).forEach((text, index) => {
     const li = document.createElement("li");
-    li.className = "step";
+    li.className = "step step-checkable";
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.className = "step-check";
+    checkbox.setAttribute("aria-label", "Stap " + (index + 1) + " klaar");
+    const content = document.createElement("div");
+    content.className = "step-content";
     const p = document.createElement("p");
     p.textContent = text;
-    li.appendChild(p);
+    content.appendChild(p);
+    stepChecks.push(checkbox);
+    if (index === 0 && recipe.miseEnPlace) {
+      prepStepCheck = checkbox;
+      const prepList = document.createElement("div");
+      prepList.className = "prep-groups";
+      let group = null;
+      (recipe.ingredients || []).forEach(item => {
+        if (item.type === "divider" || !group) {
+          group = document.createElement("div");
+          group.className = "prep-group";
+          const title = document.createElement("label");
+          title.className = "prep-group-title";
+          const check = document.createElement("input");
+          check.type = "checkbox";
+          check.className = "prep-check";
+          const titleText = document.createElement("span");
+          titleText.textContent = item.type === "divider" ? item.label || "Apart klaarzetten" : "Klaarzetten";
+          title.append(check, titleText);
+          group.appendChild(title);
+          prepChecks.push(check);
+          check.addEventListener("change", () => {
+            markPrep(check, check.checked);
+            if (prepStepCheck) markStep(prepStepCheck, prepChecks.every(box => box.checked));
+            updateStepProgress();
+          });
+          prepList.appendChild(group);
+          if (item.type === "divider") return;
+        }
+        const row = document.createElement("div");
+        row.className = "prep-ingredient";
+        row.dataset.qty = item.qty ?? "";
+        row.dataset.unit = item.unit ?? "";
+        row.dataset.label = item.label ?? "";
+        const qty = document.createElement("span");
+        qty.className = "ing-qty";
+        qty.textContent = formatQty(item.qty, item.unit);
+        const name = document.createElement("span");
+        name.textContent = item.label ?? "";
+        row.append(qty, name);
+        group.appendChild(row);
+      });
+      content.appendChild(prepList);
+    }
+    checkbox.addEventListener("change", () => {
+      markStep(checkbox, checkbox.checked);
+      if (checkbox === prepStepCheck) prepChecks.forEach(box => markPrep(box, checkbox.checked));
+      updateStepProgress();
+    });
+    li.append(checkbox, content);
     stepList?.appendChild(li);
   });
+  updateStepProgress();
 
   function renderQuantities(servings) {
-    [...ingList.querySelectorAll("li[data-qty]")].forEach(li => {
+    [...ingList.querySelectorAll("li[data-qty]"), ...(stepList?.querySelectorAll(".prep-ingredient[data-qty]") || [])].forEach(li => {
       const baseQty = parseFloat(li.dataset.qty);
       const qtyEl = li.querySelector(".ing-qty");
       if (Number.isNaN(baseQty) || !qtyEl) return;
