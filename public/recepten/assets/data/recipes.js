@@ -255,17 +255,75 @@ window.RECIPES = [
       }
     ],
     "steps": [
-      "Zet eerst alles klaar volgens de kommetjes hieronder. Vink elk kommetje af zodra het klaarstaat. Hou de apart vermelde ingrediënten gescheiden; gekoelde ingrediënten blijven afgedekt in de frigo. Mise-en-place: rasp alle look (½ el + 3 teentjes) en gember (½ el + 10 g) voor dit recept in één keer. Verdeel elk ingrediënt meteen over marinade en saus. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
-      "Dep de kip droog, snij in stukken van ongeveer 4 cm en meng met citroensap, zout, paprikapoeder en cayennepeper. Laat 20 min afgedekt marineren in de frigo. Giet eventueel overtollig vocht voorzichtig af, zonder de kip te spoelen.",
-      "Verwarm de neutrale olie zachtjes, haal van het vuur en roer het paprikapoeder, komijnpoeder, korianderpoeder, kurkuma en cayennepeper voor de tweede marinade er 10–15 sec door. Laat afkoelen. Meng met de yoghurt, garam masala, gember en look.",
-      "Masseer de tweede marinade in de kip en laat afgedekt in de frigo marineren: liefst 4 uur of een nacht, minstens 1 uur als het sneller moet.",
-      "Smelt voor de saus 20 g boter op middellaag vuur. Bak kardemom, kruidnagels, komijnzaad en laurier 30–45 sec tot ze geuren. Voeg de gember en look toe en bak 1 min zonder te bruinen.",
-      "Zet het vuur lager en roer paprikapoeder, cayennepeper en kaneel er 10 sec door. Voeg onmiddellijk tomaten, cashewnoten, water en zout toe. Plet de tomaten grof.",
-      "Laat 35–40 min zachtjes pruttelen met het deksel schuin op de pot. Roer regelmatig en voeg zo nodig een scheut water toe. De tomaten moeten uiteenvallen, de cashews zacht zijn en de rauwe tomatensmaak verdwenen zijn.",
-      "Verwijder laurier, kardemom en kruidnagels. Mix 2–3 min tot helemaal glad en duw de saus door een fijne zeef.",
-      "Zet de saus op laag vuur en roer de resterende 30 g boter, room en garam masala erdoor. Laat 3–5 min zachtjes verwarmen zonder hard te koken. Proef en breng op smaak met zout en indien nodig suiker.",
-      "Verwarm de oven op de hoogste grillstand (ongeveer 250 °C). Verdeel de gemarineerde kip over een licht ingevet rooster met een bakplaat eronder. Laat ruimte tussen de stukken. Gril 12–18 min, draai halverwege en controleer of de kip minstens 74 °C bereikt. Zoek donker geblakerde randjes, niet verbrande kip.",
-      "Voeg de gegrilde kip en eventueel volledig doorgegaarde braadsappen toe aan de saus. Laat nog 5 min zachtjes sudderen. Serveer met basmatirijst of jeera rice en verse garlic naan."
+      {
+        "title": "Mise-en-place",
+        "lines": [
+          "Rasp alle look en gember in één keer. Verdeel over de kommetjes hieronder.",
+          "Hou kip en gekoelde ingrediënten afgedekt in de frigo."
+        ]
+      },
+      {
+        "title": "Eerste marinade",
+        "lines": [
+          "Dep de kip droog en snij in stukken van ± 4 cm.",
+          "Meng met kommetje 1. Laat 20 min marineren in de frigo.",
+          "Giet overtollig vocht af, niet spoelen."
+        ]
+      },
+      {
+        "title": "Tweede marinade",
+        "lines": [
+          "Verwarm de olie zachtjes en haal van het vuur.",
+          "Roer kommetje 3 er 10–15 sec door. Laat afkoelen.",
+          "Meng met kommetje 2. Masseer in de kip.",
+          "Marineer afgedekt in de frigo: minstens 1 uur, liefst 4 uur of een nacht."
+        ]
+      },
+      {
+        "title": "Start de saus",
+        "lines": [
+          "Smelt de boter op middellaag vuur.",
+          "Rooster kommetje 4 gedurende 30–45 sec.",
+          "Voeg kommetje 5 toe en bak 1 min zonder te bruinen."
+        ]
+      },
+      {
+        "title": "Tomatenbasis",
+        "lines": [
+          "Zet het vuur lager. Bak kommetje 6 gedurende 10 sec.",
+          "Voeg onmiddellijk kom 7 toe. Plet de tomaten grof.",
+          "Laat 35–40 min zacht pruttelen met het deksel schuin op de pot. Roer af en toe; voeg zo nodig water toe."
+        ]
+      },
+      {
+        "title": "Mix & zeef",
+        "lines": [
+          "Verwijder laurier, kardemom en kruidnagels.",
+          "Mix 2–3 min tot glad. Duw door een fijne zeef."
+        ]
+      },
+      {
+        "title": "Werk de saus af",
+        "lines": [
+          "Roer kommetje 8 door de saus op laag vuur.",
+          "Verwarm 3–5 min zonder hard te koken. Proef en voeg zo nodig suiker en zout toe."
+        ]
+      },
+      {
+        "title": "Gril de kip",
+        "lines": [
+          "Verwarm de ovengrill op de hoogste stand (± 250 °C).",
+          "Leg de kip met tussenruimte op een ingevet rooster, met een bakplaat eronder.",
+          "Gril 12–18 min en draai halverwege. Zorg voor donkere randjes en een kerntemperatuur van minstens 74 °C."
+        ]
+      },
+      {
+        "title": "Serveer",
+        "lines": [
+          "Voeg de gegrilde kip en eventueel volledig doorgegaarde braadsappen toe aan de saus.",
+          "Laat nog 5 min zacht sudderen. Serveer met rijst en garlic naan."
+        ]
+      }
     ],
     "notes": "De dubbele marinade, de donkere grillrandjes en het zeven van de saus maken het verschil. Deze versie gebruikt paprikapoeder en cayenne in plaats van Kashmiri chili; laurier en een snuif kaneel in de saus, zonder kasuri methi. Geen kokosmelk. De tomatensmaak moet volledig ontwikkeld zijn vóór de room erbij gaat.",
     "type": [
@@ -282,7 +340,8 @@ window.RECIPES = [
         "label": "Garlic butter naan"
       }
     ],
-    "relatedTitle": "Maak ook bij dit Indiase menu"
+    "relatedTitle": "Maak ook bij dit Indiase menu",
+    "menuTip": "Volledig Indiaas menu? Rasp alle look en gember in één keer vóór je de kip aanraakt. Verdeel volgens de hoeveelheden in de drie recepten. Gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam."
   },
   {
     "slug": "punjabi-samosas",
@@ -452,17 +511,70 @@ window.RECIPES = [
       }
     ],
     "steps": [
-      "Zet eerst alles klaar volgens de kommetjes hieronder. Vink elk kommetje af zodra het klaarstaat. Hou de apart vermelde ingrediënten gescheiden; gekoelde ingrediënten blijven afgedekt in de frigo. Mise-en-place: rasp de 8 g gember voor de vulling alvast. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
-      "Meng de bloem en het zout. Wrijf de 30 g ghee 3–4 min met de vingertoppen door de bloem tot het mengsel op vochtig zand lijkt. Knijp een handvol samen: het moet een brokje blijven.",
-      "Voeg eerst 30 ml koud water toe, daarna telkens een theelepel tot het deeg samenhangt. Kneed maximaal 1–2 min: het moet stevig en niet kleverig zijn. Dek af en laat 40 min rusten op kamertemperatuur; 1–2 uur kan ook.",
-      "Kook de geschilde aardappelen in gezouten water tot ze gaar zijn (ongeveer 15 min). Giet af en laat goed uitdampen.",
-      "Verhit 1 el ghee op middelhoog vuur. Rooster komijnzaad, geplet korianderzaad en venkelzaad 30–45 sec. Voeg gember en groene chili toe en bak 30 sec.",
-      "Bak de erwtjes 2–3 min mee. Zet het vuur lager, voeg garam masala, kurkuma en cayenne toe en roer 15 sec.",
-      "Voeg de aardappelen toe, breek ze grof met een houten lepel en bak 3–4 min mee. Zet het vuur uit en meng citroensap, verse koriander en zout erdoor. Proef: de vulling mag uitgesproken kruidig, friszuur en licht pikant zijn. Spreid uit op een bord en laat volledig afkoelen.",
-      "Verdeel het deeg in 3 gelijke bolletjes. Rol elk bolletje uit tot een ovaal van ongeveer 18 × 14 cm en 1,5–2 mm dik. Snij dwars doormidden zodat je 6 deeglapjes krijgt.",
-      "Bevochtig de rechte rand van elk deeglapje met water, vouw tot een kegeltje en druk de naad dicht. Vul met ongeveer 2 el aardappelmengsel. Laat 1 cm vrij, bevochtig de bovenrand en druk zorgvuldig dicht. Bewaar afgedekt tot het frituren.",
-      "Verhit neutrale olie tot 150 °C. Frituur maximaal 3 samosa’s tegelijk gedurende 10–12 min. Verhoog naar 165 °C en frituur nog 3–5 min tot goudbruin en krokant. Laat uitlekken op een rooster.",
-      "Serveer warm, eventueel met munt-korianderchutney en tamarinde-dadelchutney."
+      {
+        "title": "Mise-en-place",
+        "lines": [
+          "Rasp de gember, snij de chili en hak de koriander.",
+          "Zet de kommetjes hieronder klaar."
+        ]
+      },
+      {
+        "title": "Maak het deeg",
+        "lines": [
+          "Meng kom 1. Wrijf de ghee 3–4 min door de bloem tot vochtig zand.",
+          "Knijptest: een handvol moet een brokje blijven.",
+          "Voeg eerst ongeveer ¾ van het koude water toe, daarna beetje bij beetje.",
+          "Kneed maximaal 1–2 min tot een stevig, niet-kleverig deeg. Dek af en laat 40 min rusten."
+        ]
+      },
+      {
+        "title": "Kook de aardappelen",
+        "lines": [
+          "Kook in gezouten water tot gaar (± 15 min).",
+          "Giet af en laat goed uitdampen."
+        ]
+      },
+      {
+        "title": "Rooster de specerijen",
+        "lines": [
+          "Verhit de ghee voor de vulling op middelhoog vuur.",
+          "Rooster kommetje 2 gedurende 30–45 sec.",
+          "Voeg kommetje 3 toe en bak 30 sec."
+        ]
+      },
+      {
+        "title": "Maak de vulling",
+        "lines": [
+          "Bak de erwtjes (kommetje 4) 2–3 min mee.",
+          "Zet het vuur lager. Roer kommetje 5 er 15 sec door.",
+          "Voeg de aardappelen toe, breek ze grof en bak 3–4 min.",
+          "Haal van het vuur en voeg kommetje 6 toe. Proef. Spreid uit en laat volledig afkoelen."
+        ]
+      },
+      {
+        "title": "Rol het deeg",
+        "lines": [
+          "Verdeel in 3 gelijke bolletjes.",
+          "Rol elk bolletje uit tot een ovaal van ± 18 × 14 cm en 1,5–2 mm dik.",
+          "Snij dwars doormidden: 6 deeglapjes."
+        ]
+      },
+      {
+        "title": "Vul & vouw",
+        "lines": [
+          "Bevochtig de rechte rand met water en vouw tot een kegeltje.",
+          "Druk de naad dicht. Vul met ± 2 el vulling; laat 1 cm vrij.",
+          "Bevochtig de bovenrand, druk dicht en bewaar afgedekt."
+        ]
+      },
+      {
+        "title": "Frituur",
+        "lines": [
+          "Verhit de olie tot 150 °C. Frituur maximaal 3 tegelijk, 10–12 min.",
+          "Verhoog naar 165 °C en frituur nog 3–5 min tot goudbruin.",
+          "Laat uitlekken op een rooster. Serveer warm met chutney."
+        ]
+      }
     ],
     "notes": "Voor 2 personen als voorgerecht (6 stuks). Niet te lang kneden, de vulling droog en grof houden en langzaam frituren op 150 °C: zo krijg je de brosse korst. Citroen vervangt het amchur; ajwain is weggelaten.",
     "type": [
@@ -480,7 +592,8 @@ window.RECIPES = [
         "label": "Garlic butter naan"
       }
     ],
-    "relatedTitle": "Maak ook bij dit Indiase menu"
+    "relatedTitle": "Maak ook bij dit Indiase menu",
+    "menuTip": "Volledig Indiaas menu? Rasp alle look en gember in één keer vóór je de kip aanraakt. Verdeel volgens de hoeveelheden in de drie recepten."
   },
   {
     "slug": "garlic-naan",
@@ -593,16 +706,72 @@ window.RECIPES = [
       }
     ],
     "steps": [
-      "Zet eerst alles klaar volgens de kommetjes hieronder. Vink elk kommetje af zodra het klaarstaat. Hou de apart vermelde ingrediënten gescheiden; gekoelde ingrediënten blijven afgedekt in de frigo. Mise-en-place: rasp de look voor de lookboter alvast en bewaar afgedekt in de frigo. Maak je het volledige Indiase menu voor 2 personen? Rasp dan vóór je de kip aanraakt alle look en gember in één keer, maar hou ze apart. Verdeel de look over 3 porties: ½ el voor de kipmarinade, 3 teentjes voor de saus en 2 teentjes voor de lookboter van de naan. Verdeel de gember over 3 porties: ½ el voor de kipmarinade, 10 g voor de saus en 8 g voor de samosavulling. Bewaar de porties afzonderlijk afgedekt in de frigo tot gebruik; gebruik schone lepels en meng niets terug dat met rauwe kip in contact kwam.",
-      "Verwarm de melk tot ongeveer 35 °C. Meng 90 ml melk met de suiker en droge gist en laat 5–10 min staan.",
-      "Meng bloem, bakpoeder en zout. Voeg yoghurt, olie en het melkmengsel toe. Kneed 8–10 min tot het deeg soepel, elastisch, zacht en licht kleverig is. Voeg indien nodig de resterende melk toe. Gebruik niet te snel extra bloem.",
-      "Vet een ruime kom licht in met olie en draai de deegbal erin om. Dek af met folie of een vochtige, goed uitgewrongen keukenhanddoek. Laat rijzen tot ongeveer verdubbeld: 90–120 min op kamertemperatuur of ongeveer 60–90 min in een oven die betrouwbaar 30–35 °C aanhoudt. Controleer bij een warme rijs na 45 min. Als je nog niet gaat bakken, zet het verdubbelde deeg afgedekt in de frigo.",
-      "Haal het deeg indien nodig uit de frigo, verdeel voorzichtig in 4 gelijke bolletjes zonder alle lucht eruit te drukken en laat afgedekt 20 min rusten op het aanrecht.",
-      "Smelt de boter met de apart gehouden geraspte look op laag vuur zonder te bruinen. Zet het vuur uit en voeg koriander en een snuif zout toe.",
-      "Rek elk bolletje met je vingers uit tot een langwerpige naan van 18–22 cm en 3–5 mm dik. Laat de randen iets dikker en druk de lucht niet weg. Gebruik enkel indien nodig een beetje bloem.",
-      "Verhit een gietijzeren of stalen pan 3–5 min op hoog vuur, zonder olie. Gebruik bij een antiaanbakpan middelhoog tot hoog vuur en voorkom oververhitting.",
-      "Bak elke naan 30–60 sec tot grote luchtbellen ontstaan en de onderkant donkerbruine plekjes krijgt. Druk de bellen niet plat. Draai om en bak nog 30–60 sec tot het deeg helemaal gaar is.",
-      "Bestrijk onmiddellijk royaal met de lookboter. Stapel onder een schone, droge keukenhanddoek om de naan warm en zacht te houden. Serveer vers bij butter chicken."
+      {
+        "title": "Mise-en-place",
+        "lines": [
+          "Rasp de look en hak de koriander.",
+          "Zet de kommetjes hieronder klaar."
+        ]
+      },
+      {
+        "title": "Activeer de gist",
+        "lines": [
+          "Verwarm de melk tot ± 35 °C.",
+          "Meng met kommetje 2 en laat 5–10 min staan."
+        ]
+      },
+      {
+        "title": "Maak het deeg",
+        "lines": [
+          "Meng kom 1 met kommetje 3 en het melkmengsel.",
+          "Kneed 8–10 min tot soepel en licht kleverig.",
+          "Voeg zo nodig extra melk toe. Gebruik zo weinig mogelijk extra bloem."
+        ]
+      },
+      {
+        "title": "Laat rijzen",
+        "lines": [
+          "Leg het deeg in een licht geoliede kom en dek af.",
+          "Laat verdubbelen: 90–120 min op kamertemperatuur of 60–90 min bij 30–35 °C.",
+          "Controleer bij warme rijs na 45 min. Zet eventueel afgedekt in de frigo tot gebruik."
+        ]
+      },
+      {
+        "title": "Verdeel het deeg",
+        "lines": [
+          "Verdeel voorzichtig in 4 bolletjes zonder alle lucht eruit te drukken.",
+          "Laat afgedekt 20 min rusten."
+        ]
+      },
+      {
+        "title": "Maak de lookboter",
+        "lines": [
+          "Smelt kommetje 4 op laag vuur zonder te bruinen.",
+          "Haal van het vuur en voeg kommetje 5 toe."
+        ]
+      },
+      {
+        "title": "Vorm de naan",
+        "lines": [
+          "Rek met je vingers uit tot 18–22 cm lang en 3–5 mm dik.",
+          "Laat de randen iets dikker. Druk de lucht niet weg."
+        ]
+      },
+      {
+        "title": "Bak de naan",
+        "lines": [
+          "Verhit een droge gietijzeren of stalen pan 3–5 min op hoog vuur. Bij antiaanbak: middelhoog tot hoog, niet oververhitten.",
+          "Bak 30–60 sec tot grote bellen en donkere plekjes ontstaan.",
+          "Draai om en bak nog 30–60 sec tot gaar."
+        ]
+      },
+      {
+        "title": "Werk af",
+        "lines": [
+          "Bestrijk meteen met lookboter.",
+          "Stapel onder een droge keukenhanddoek en serveer warm."
+        ]
+      }
     ],
     "notes": "Voor 2 personen (4 naans). Een zacht deeg, voldoende rijs, voorzichtig uitrekken en een hete droge pan zijn de geheimen. Als het deeg zwart wordt zonder bellen, zet het vuur lager. Als de naan bleek en hard blijft, zet het vuur hoger. Voor extra smaak kan het deeg de avond voordien met 1–1,5 g droge gist afgedekt in de frigo rijzen.",
     "type": [
@@ -620,7 +789,8 @@ window.RECIPES = [
         "label": "Punjabi samosa’s"
       }
     ],
-    "relatedTitle": "Maak ook bij dit Indiase menu"
+    "relatedTitle": "Maak ook bij dit Indiase menu",
+    "menuTip": "Volledig Indiaas menu? Rasp alle look en gember in één keer vóór je de kip aanraakt. Verdeel volgens de hoeveelheden in de drie recepten."
   },
   {
     "slug": "pita-falafel-geroosterde-aubergine",
