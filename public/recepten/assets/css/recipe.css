@@ -358,3 +358,35 @@
   line-height: 1.45;
 }
 .prep-done .prep-ingredient, .prep-done .prep-group-title span { opacity: .55; text-decoration: line-through; }
+
+
+/* Compacte kookstappen met behoud van de bestaande recepttypografie. */
+.step-title {
+  margin: 0 0 7px;
+  font-family: var(--font-body);
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 600;
+}
+.step-actions {
+  list-style: disc;
+  margin: 0;
+  padding-left: 18px;
+  font-size: 18px;
+  line-height: 1.45;
+}
+.step-actions > li { margin: 0 0 5px; padding-left: 1px; }
+.step-actions > li:last-child { margin-bottom: 0; }
+.step-done .step-title, .step-done .step-actions {
+  opacity: .55;
+  text-decoration: line-through;
+}
+.menu-tip { margin: 12px 0 0; font-size: 15px; line-height: 1.4; }
+.menu-tip summary { cursor: pointer; }
+.menu-tip p { margin: 7px 0 0; font-size: 15px; line-height: 1.45; }
+@media (max-width: 600px) {
+  .step.step-checkable { grid-template-columns: 19px 22px minmax(0,1fr); gap: 7px; }
+  .step-title { font-size: 21px; }
+  .step-actions { font-size: 17px; line-height: 1.42; padding-left: 16px; }
+  .prep-group-title { letter-spacing: 0; }
+}
