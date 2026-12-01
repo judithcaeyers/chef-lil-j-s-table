@@ -234,7 +234,7 @@ function renderRecipe(recipe) {
       const prepList = document.createElement("div");
       prepList.className = "prep-groups";
       let group = null;
-      (recipe.ingredients || []).forEach(item => {
+      (recipe.prepIngredients || recipe.ingredients || []).forEach(item => {
         if (item.type === "divider" || !group) {
           group = document.createElement("div");
           group.className = "prep-group";
