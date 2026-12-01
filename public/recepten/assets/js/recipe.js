@@ -1,7 +1,7 @@
 function getSlug() { return new URLSearchParams(window.location.search).get("slug"); }
 function findRecipeBySlug(slug) { return Array.isArray(window.RECIPES) ? window.RECIPES.find(r => r.slug === slug) || null : null; }
 function formatNumberNL(n) {
-  const rounded = Math.round(n * 10) / 10;
+  const rounded = Math.round(n * 100) / 100;
   return Number.isInteger(rounded) ? String(rounded) : String(rounded).replace(".", ",");
 }
 function formatQty(qty, unit) {
@@ -91,7 +91,7 @@ function renderRecipe(recipe) {
     ["pizza-basisdeeg", "vietnamese-spring-rolls"].includes(recipe.slug);
   const heroImage = useStepPlanAsHero ? recipe.detailImage : recipe.image;
   if (heroImage && image && imageWrap) {
-    image.src = `../${heroImage}`;
+    image.src = /^(data:|https?:)/i.test(heroImage) ? heroImage : `../${heroImage}`;
     image.alt = useStepPlanAsHero
       ? recipe.detailImageAlt || `Stappenplan voor ${recipe.title}`
       : recipe.title;
@@ -127,6 +127,37 @@ function renderRecipe(recipe) {
 
   const ingList = document.getElementById("ing-list");
   if (!ingList) return;
+  if (recipe.miseEnPlace) {
+    const heading = ingList.closest(".ingredients")?.querySelector(".section-title");
+    if (heading) heading.textContent = "Ingrediënten & mise-en-place";
+    const intro = document.createElement("p");
+    intro.textContent = "Zet alles vooraf klaar. De ingrediënten binnen elk kommetje mogen samen, tenzij anders vermeld.";
+    intro.style.margin = "0 0 14px";
+    intro.style.fontSize = "15px";
+    ingList.before(intro);
+  }
+  const toolbar = document.createElement("div");
+  Object.assign(toolbar.style, {display:"flex", justifyContent:"space-between", alignItems:"center", gap:"8px", margin:"0 0 12px", fontSize:"13px"});
+  const progress = document.createElement("span");
+  progress.setAttribute("aria-live","polite");
+  const reset = document.createElement("button");
+  reset.type = "button";
+  reset.textContent = "Opnieuw";
+  Object.assign(reset.style, {background:"transparent", color:"inherit", border:"1px solid var(--hair)", padding:"5px 9px", cursor:"pointer"});
+  toolbar.append(progress, reset);
+  ingList.before(toolbar);
+  function refreshChecklist() {
+    const boxes = [...ingList.querySelectorAll(".ingredient-check")];
+    const count = boxes.filter(box => box.checked).length;
+    progress.textContent = count + " van " + boxes.length + " klaargezet";
+    reset.disabled = count === 0;
+  }
+  reset.addEventListener("click", () => {
+    ingList.querySelectorAll(".ingredient-check").forEach(box => {
+      box.checked = false;
+      box.dispatchEvent(new Event("change"));
+    });
+  });
   (recipe.ingredients || []).forEach(item => {
     if (item?.type === "divider") {
       const divider = document.createElement("li");
@@ -160,9 +191,20 @@ function renderRecipe(recipe) {
       label.className = "ingredient-name";
     }
     label.textContent = item?.label ?? "";
-    li.append(qty, label);
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.className = "ingredient-check";
+    checkbox.setAttribute("aria-label", (item?.label || "Ingrediënt") + " klaargezet");
+    Object.assign(checkbox.style, {width:"18px",height:"18px",margin:"3px 0 0",accentColor:"var(--ink)",cursor:"pointer"});
+    li.style.gridTemplateColumns = "20px minmax(52px,auto) minmax(0,1fr)";
+    checkbox.addEventListener("change", () => {
+      [qty,label].forEach(el => {el.style.textDecoration = checkbox.checked ? "line-through" : ""; el.style.opacity = checkbox.checked ? "0.55" : "";});
+      refreshChecklist();
+    });
+    li.append(checkbox, qty, label);
     ingList.appendChild(li);
   });
+  refreshChecklist();
 
   const stepList = document.getElementById("step-list");
   (recipe.steps || []).forEach(text => {
@@ -212,7 +254,12 @@ function renderRecipe(recipe) {
   const copyBtn = document.getElementById("copy-btn");
   copyBtn?.addEventListener("click", async () => {
     const lines = [`${recipe.title} – ingrediënten (${currentServings} personen)`, ""];
-    [...ingList.querySelectorAll("li[data-qty]")].forEach(li => {
+    [...ingList.querySelectorAll("li[data-qty], li.ingredient-section-divider")].forEach(li => {
+      if (li.classList.contains("ingredient-section-divider")) {
+        const heading = li.textContent.trim();
+        if (heading) lines.push("", heading);
+        return;
+      }
       const qty = li.querySelector(".ing-qty")?.textContent?.trim() || "";
       const name = li.querySelector(".ingredient-name")?.textContent?.trim() || "";
       if (qty || name) lines.push(`- ${qty} ${name}`.trim());
@@ -254,6 +301,7 @@ function renderRelatedRecipes(recipe) {
   if (!section || !list || !Array.isArray(recipe.relatedRecipes) || !recipe.relatedRecipes.length) return;
 
   list.innerHTML = "";
+  if (recipe.relatedTitle) { const heading = section.querySelector(".section-title"); if (heading) heading.textContent = recipe.relatedTitle; }
   recipe.relatedRecipes.forEach(item => {
     const a = document.createElement("a");
     a.className = "related-recipe-link";
@@ -288,7 +336,7 @@ function renderMoreRecipes(currentRecipe) {
     media.className = "more-card-media";
     if (r.image) {
       const img = document.createElement("img");
-      img.src = `../${r.image}`;
+      img.src = /^(data:|https?:)/i.test(r.image) ? r.image : `../${r.image}`;
       img.alt = r.title;
       img.loading = "lazy";
       media.appendChild(img);
