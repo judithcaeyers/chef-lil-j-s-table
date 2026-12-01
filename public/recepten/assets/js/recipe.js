@@ -210,9 +210,24 @@ function renderRecipe(recipe) {
     checkbox.setAttribute("aria-label", "Stap " + (index + 1) + " klaar");
     const content = document.createElement("div");
     content.className = "step-content";
-    const p = document.createElement("p");
-    p.textContent = text;
-    content.appendChild(p);
+    if (typeof text === "string") {
+      const p = document.createElement("p");
+      p.textContent = text;
+      content.appendChild(p);
+    } else {
+      const title = document.createElement("h3");
+      title.className = "step-title";
+      title.textContent = text.title || "";
+      content.appendChild(title);
+      const actions = document.createElement("ul");
+      actions.className = "step-actions";
+      (text.lines || []).forEach(line => {
+        const action = document.createElement("li");
+        action.textContent = line;
+        actions.appendChild(action);
+      });
+      content.appendChild(actions);
+    }
     stepChecks.push(checkbox);
     if (index === 0 && recipe.miseEnPlace) {
       prepStepCheck = checkbox;
@@ -255,6 +270,16 @@ function renderRecipe(recipe) {
         group.appendChild(row);
       });
       content.appendChild(prepList);
+      if (recipe.menuTip) {
+        const tip = document.createElement("details");
+        tip.className = "menu-tip";
+        const summary = document.createElement("summary");
+        summary.textContent = "Maak je het volledige Indiase menu?";
+        const note = document.createElement("p");
+        note.textContent = recipe.menuTip.replace(/^Volledig Indiaas menu\?\s*/, "");
+        tip.append(summary, note);
+        content.appendChild(tip);
+      }
     }
     checkbox.addEventListener("change", () => {
       markStep(checkbox, checkbox.checked);
