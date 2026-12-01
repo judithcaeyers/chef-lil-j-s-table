@@ -304,3 +304,57 @@
 .stepper button:hover { background: var(--color-hover); color: var(--bg); }
 .related-recipe-link:hover { color: var(--color-hover); border-color: var(--color-hover); }
 .more-card:hover { color: var(--color-hover); }
+
+
+/* Afvinken tijdens de bereiding; de ingrediëntenkaart blijft ongewijzigd. */
+.step-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 12px;
+  font-family: var(--font-ui);
+  font-size: 11px;
+}
+.step-controls button {
+  background: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+  padding: 5px 9px;
+  font: inherit;
+  cursor: pointer;
+}
+.step-controls button:disabled { opacity: .4; cursor: default; }
+.step.step-checkable { grid-template-columns: 24px 24px minmax(0,1fr); gap: 8px; }
+.step-check, .prep-check {
+  width: 18px;
+  height: 18px;
+  margin: 3px 0 0;
+  accent-color: var(--color-hover);
+  cursor: pointer;
+}
+.step-content { min-width: 0; }
+.step-done .step-content > p { opacity: .55; text-decoration: line-through; }
+.prep-groups { margin-top: 16px; }
+.prep-group { border-top: 1px solid currentColor; padding: 10px 0; }
+.prep-group-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 0 0 6px;
+}
+.prep-group-title .prep-check { flex: 0 0 18px; }
+.prep-ingredient {
+  display: grid;
+  grid-template-columns: minmax(58px,auto) minmax(0,1fr);
+  gap: 8px;
+  padding: 2px 0 2px 27px;
+  font-size: 16px;
+  line-height: 1.45;
+}
+.prep-done .prep-ingredient, .prep-done .prep-group-title span { opacity: .55; text-decoration: line-through; }
