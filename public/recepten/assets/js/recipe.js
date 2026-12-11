@@ -264,7 +264,11 @@ function renderRecipe(recipe) {
         const qty = document.createElement("span");
         qty.className = "ing-qty";
         qty.textContent = formatQty(item.qty, item.unit);
-        const name = document.createElement("span");
+        const name = document.createElement(item.linkTo ? "a" : "span");
+        if (item.linkTo) {
+          name.className = "ingredient-name ingredient-recipe-link";
+          name.href = `recept.html?slug=${item.linkTo}`;
+        }
         name.textContent = item.label ?? "";
         row.append(qty, name);
         group.appendChild(row);
