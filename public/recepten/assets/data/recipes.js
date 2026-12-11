@@ -10,7 +10,7 @@ window.RECIPES = [
       "lunch"
     ],
     "title": "Wontonsoep met varkensdumplings",
-    "description": "Zelfgemaakte sappige dumplings met varkensgehakt, paksoi, gember en lente-ui in een heldere kippenbouillon met gebakken shiitake en crispy chili oil. Zonder scampi, gewoon met bouillonblokjes.",
+    "description": "Zelfgemaakte sappige dumplings met varkensgehakt, paksoi, gember en lente-ui in een heldere kippenbouillon met gebakken shiitake en huisgemaakte chiliolie. Zonder scampi, gewoon met bouillonblokjes.",
     "time": "± 60 min",
     "prep": 60,
     "servings": 2,
@@ -131,7 +131,8 @@ window.RECIPES = [
       {
         "qty": null,
         "unit": "",
-        "label": "crispy chili oil"
+        "label": "huisgemaakte chiliolie",
+        "linkTo": "chiliolie"
       },
       {
         "qty": 1200,
@@ -316,7 +317,8 @@ window.RECIPES = [
       {
         "qty": null,
         "unit": "",
-        "label": "crispy chili oil"
+        "label": "huisgemaakte chiliolie",
+        "linkTo": "chiliolie"
       },
       {
         "qty": null,
@@ -379,11 +381,18 @@ window.RECIPES = [
         "title": "Serveer",
         "lines": [
           "Verdeel de dumplings en groenten over de kommen en overgiet met de hete bouillon.",
-          "Werk af met kommetje 7: lente-ui, enkele druppels sesamolie en een flinke theelepel crispy chili oil per kom."
+          "Werk af met kommetje 7: lente-ui, enkele druppels sesamolie en een flinke theelepel huisgemaakte chiliolie per kom."
         ]
       }
     ],
-    "notes": "Goed voor ongeveer 20–24 dumplings voor twee personen. De paksoi maakt de vulling sappig; goed uitknijpen en het gehakt stevig mengen is essentieel. Chinese kool kan ook. Noodles zijn niet nodig, zeker als je er krokante kip bij serveert.\n\nSmaakt de bouillon vlak? Voeg een beetje oestersaus of een halve theelepel rijstazijn toe. Volg voor de bouillonblokjes de dosering op de verpakking.\n\nExtra dumplings kan je ongekookt afzonderlijk invriezen als de ingrediënten veilig gekoeld zijn gebleven en de wrappers daarvoor geschikt zijn; daarna samen in een diepvrieszak bewaren. Kook ze rechtstreeks uit de diepvries tot ze volledig gaar zijn."
+    "notes": "Goed voor ongeveer 20–24 dumplings voor twee personen. De paksoi maakt de vulling sappig; goed uitknijpen en het gehakt stevig mengen is essentieel. Chinese kool kan ook. Noodles zijn niet nodig, zeker als je er krokante kip bij serveert.\n\nSmaakt de bouillon vlak? Voeg een beetje oestersaus of een halve theelepel rijstazijn toe. Volg voor de bouillonblokjes de dosering op de verpakking.\n\nExtra dumplings kan je ongekookt afzonderlijk invriezen als de ingrediënten veilig gekoeld zijn gebleven en de wrappers daarvoor geschikt zijn; daarna samen in een diepvrieszak bewaren. Kook ze rechtstreeks uit de diepvries tot ze volledig gaar zijn.",
+    "relatedRecipes": [
+      {
+        "slug": "chiliolie",
+        "label": "Huisgemaakte chiliolie"
+      }
+    ],
+    "relatedTitle": "Maak ook"
   },
   {
     "slug": "butter-chicken",
