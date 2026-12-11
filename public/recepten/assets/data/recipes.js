@@ -3,6 +3,389 @@
 
 window.RECIPES = [
   {
+    "slug": "wontonsoep-met-varkensdumplings",
+    "kicker": "Soep",
+    "type": [
+      "dinner",
+      "lunch"
+    ],
+    "title": "Wontonsoep met varkensdumplings",
+    "description": "Zelfgemaakte sappige dumplings met varkensgehakt, paksoi, gember en lente-ui in een heldere kippenbouillon met gebakken shiitake en crispy chili oil. Zonder scampi, gewoon met bouillonblokjes.",
+    "time": "± 60 min",
+    "prep": 60,
+    "servings": 2,
+    "level": "Gemiddeld",
+    "dieet": [],
+    "ingredientsFilter": [
+      "varkensgehakt",
+      "dumplingwrappers",
+      "paksoi",
+      "shiitake",
+      "lente-ui",
+      "gember",
+      "look",
+      "kippenbouillon",
+      "sojasaus",
+      "oestersaus",
+      "sesamolie",
+      "chiliolie"
+    ],
+    "ingredients": [
+      {
+        "type": "divider",
+        "label": "Groenten"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "baby paksoi (voldoende voor 100–150 g in de vulling en de rest in de soep)"
+      },
+      {
+        "qty": 150,
+        "unit": "g",
+        "label": "shiitake"
+      },
+      {
+        "qty": 1,
+        "unit": "bosje",
+        "label": "lente-ui (minstens 5 stengels)"
+      },
+      {
+        "qty": 8,
+        "unit": "cm",
+        "label": "verse gember"
+      },
+      {
+        "qty": 5,
+        "unit": "teentjes",
+        "label": "look"
+      },
+      {
+        "type": "divider",
+        "label": "Vlees"
+      },
+      {
+        "qty": 250,
+        "unit": "g",
+        "label": "varkensgehakt"
+      },
+      {
+        "type": "divider",
+        "label": "Voorraadkast"
+      },
+      {
+        "qty": 24,
+        "unit": "st",
+        "label": "dumplingwrappers (20–24, diepgevroren)"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "kippenbouillonblokjes (volgens verpakking)"
+      },
+      {
+        "qty": 2,
+        "unit": "el",
+        "label": "lichte sojasaus"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "oestersaus"
+      },
+      {
+        "qty": 2,
+        "unit": "tl",
+        "label": "sesamolie (+ extra voor afwerking)"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "suiker"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "witte peper"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "zout"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "maïzena"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "Shaoxing rijstwijn (optioneel)"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "neutrale olie"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "crispy chili oil"
+      },
+      {
+        "qty": 1200,
+        "unit": "ml",
+        "label": "water (+ extra voor de vulling en het koken)"
+      }
+    ],
+    "miseEnPlace": true,
+    "prepIngredients": [
+      {
+        "type": "divider",
+        "label": "Kommetje 1 – Aromaten voor de bouillon"
+      },
+      {
+        "qty": 5,
+        "unit": "cm",
+        "label": "gember, in schijfjes"
+      },
+      {
+        "qty": 3,
+        "unit": "teentjes",
+        "label": "look, gekneusd"
+      },
+      {
+        "qty": 3,
+        "unit": "st",
+        "label": "lente-uitjes, witte gedeelte (groen bewaren)"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 2 – Bouillon"
+      },
+      {
+        "qty": 1200,
+        "unit": "ml",
+        "label": "water"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "kippenbouillonblokjes (volgens verpakking)"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "lichte sojasaus (naar smaak)"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "suiker"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tl",
+        "label": "witte peper"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "Shaoxing rijstwijn (optioneel)"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 3 – Groenten voor de dumplings"
+      },
+      {
+        "qty": 125,
+        "unit": "g",
+        "label": "paksoi, heel fijn gesneden (100–150 g)"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "zout"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 4 – Aromaten voor de dumplings"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "lente-uitjes, fijngesneden"
+      },
+      {
+        "qty": 3,
+        "unit": "cm",
+        "label": "gember, geraspt"
+      },
+      {
+        "qty": 2,
+        "unit": "teentjes",
+        "label": "look, geraspt"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 5 – Smaakmakers voor de dumplings"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "lichte sojasaus"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "oestersaus"
+      },
+      {
+        "qty": 2,
+        "unit": "tl",
+        "label": "sesamolie"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "suiker"
+      },
+      {
+        "qty": 0.25,
+        "unit": "tl",
+        "label": "witte peper"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "maïzena"
+      },
+      {
+        "qty": 2,
+        "unit": "el",
+        "label": "koud water"
+      },
+      {
+        "type": "divider",
+        "label": "Apart klaarzetten – Dumplings"
+      },
+      {
+        "qty": 250,
+        "unit": "g",
+        "label": "varkensgehakt"
+      },
+      {
+        "qty": 24,
+        "unit": "st",
+        "label": "ontdooide dumplingwrappers (20–24)"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "kommetje water om dicht te kleven"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 6 – Groenten voor de soep"
+      },
+      {
+        "qty": 150,
+        "unit": "g",
+        "label": "shiitake, in schijfjes"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "resterende paksoi, in grove stukken (stelen en bladeren apart)"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 7 – Afwerking"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "groene gedeelte van de lente-ui, fijngesneden"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "sesamolie"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "crispy chili oil"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "neutrale olie om te bakken"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Mise-en-place",
+        "lines": [
+          "Laat de wrappers in de gesloten verpakking ontdooien in de frigo. Hou ze afgedekt zodat ze niet uitdrogen.",
+          "Bereid de aromaten voor de bouillon en dumplings samen voor en verdeel over de kommetjes. Hou het gehakt gekoeld."
+        ]
+      },
+      {
+        "title": "Zet de bouillon op",
+        "lines": [
+          "Verhit een eetlepel neutrale olie in een soeppot. Fruit kommetje 1 gedurende 2–3 min zonder te bruinen.",
+          "Voeg kommetje 2 toe. Begin met weinig sojasaus: bouillonblokjes zijn al zout.",
+          "Laat 30–40 min zachtjes trekken met het deksel schuin op de pot."
+        ]
+      },
+      {
+        "title": "Bereid de paksoi voor",
+        "lines": [
+          "Meng kommetje 3 en laat 10 min staan. Knijp het overtollige vocht stevig uit de paksoi."
+        ]
+      },
+      {
+        "title": "Maak de dumplingvulling",
+        "lines": [
+          "Meng het varkensgehakt met kommetjes 4 en 5. Roer 2–3 min stevig in dezelfde richting tot het gehakt kleverig wordt.",
+          "Meng de uitgeknepen paksoi onder het gehakt. Bak een klein beetje vulling volledig gaar om te proeven en kruid indien nodig bij."
+        ]
+      },
+      {
+        "title": "Vouw de dumplings",
+        "lines": [
+          "Leg een volle theelepel vulling in het midden van elke wrapper. Maak de rand nat met water, vouw dubbel, druk de lucht eruit en sluit goed.",
+          "Breng eventueel de twee puntjes naar elkaar toe en kleef ze vast. Leg de dumplings op een licht met maïzena bestoven bord en hou ze afgedekt in de frigo."
+        ]
+      },
+      {
+        "title": "Werk de bouillon af",
+        "lines": [
+          "Bak de shiitake apart in een beetje neutrale olie tot ze goudbruin zijn. Zeef de bouillon en voeg de shiitake toe.",
+          "Voeg de witte paksoistelen toe en 2 min later de groene bladeren. Laat die nog kort garen.",
+          "Proef de bouillon en kruid eventueel bij."
+        ]
+      },
+      {
+        "title": "Kook de dumplings",
+        "lines": [
+          "Breng een aparte pot water aan de kook. Laat de dumplings voorzichtig zakken en kook 5–8 min zachtjes, afhankelijk van hun grootte, tot de vulling volledig gaar is (minstens 71 °C in de kern).",
+          "Haal ze met een schuimspaan uit het water. Door ze apart te koken blijft de bouillon helder."
+        ]
+      },
+      {
+        "title": "Serveer",
+        "lines": [
+          "Verdeel de dumplings en groenten over de kommen en overgiet met de hete bouillon.",
+          "Werk af met kommetje 7: lente-ui, enkele druppels sesamolie en een flinke theelepel crispy chili oil per kom."
+        ]
+      }
+    ],
+    "notes": "Goed voor ongeveer 20–24 dumplings voor twee personen. De paksoi maakt de vulling sappig; goed uitknijpen en het gehakt stevig mengen is essentieel. Chinese kool kan ook. Noodles zijn niet nodig, zeker als je er krokante kip bij serveert.\n\nSmaakt de bouillon vlak? Voeg een beetje oestersaus of een halve theelepel rijstazijn toe. Volg voor de bouillonblokjes de dosering op de verpakking.\n\nExtra dumplings kan je ongekookt afzonderlijk invriezen als de ingrediënten veilig gekoeld zijn gebleven en de wrappers daarvoor geschikt zijn; daarna samen in een diepvrieszak bewaren. Kook ze rechtstreeks uit de diepvries tot ze volledig gaar zijn."
+  },
+  {
     "slug": "butter-chicken",
     "kicker": "Curry",
     "title": "Butter chicken (Murgh Makhani)",
