@@ -9,7 +9,7 @@ window.RECIPES = [
       "dinner",
       "lunch"
     ],
-    "title": "Wontonsoep met varkensdumplings",
+    "title": "Wontonsoep",
     "description": "Zelfgemaakte sappige dumplings met varkensgehakt, paksoi, gember en lente-ui in een heldere kippenbouillon met gebakken shiitake en huisgemaakte chiliolie. Zonder scampi, gewoon met bouillonblokjes.",
     "time": "± 60 min",
     "prep": 60,
