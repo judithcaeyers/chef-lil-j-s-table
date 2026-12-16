@@ -3,6 +3,430 @@
 
 window.RECIPES = [
   {
+    "slug": "burrito-chili-con-carne",
+    "kicker": "Burrito",
+    "type": [
+      "dinner",
+      "lunch"
+    ],
+    "title": "Burrito met chili con carne",
+    "description": "Krokant gebakken burrito’s met kruidige chili con carne, limoenrijst, gesmolten cheddar en frisse, huisgemaakte guacamole.",
+    "time": "45–60 min",
+    "prep": 60,
+    "servings": 4,
+    "level": "Makkelijk",
+    "dieet": [],
+    "ingredientsFilter": [
+      "gehakt",
+      "varkensgehakt",
+      "rundsgehakt",
+      "ui",
+      "look",
+      "paprika",
+      "tomaat",
+      "kidneybonen",
+      "maïs",
+      "komijn",
+      "chili",
+      "rijst",
+      "avocado",
+      "limoen",
+      "cheddar",
+      "tortilla",
+      "koriander",
+      "zure room"
+    ],
+    "ingredients": [
+      {
+        "type": "divider",
+        "label": "Groenten & fruit"
+      },
+      {
+        "qty": 2.5,
+        "unit": "st",
+        "label": "witte uien"
+      },
+      {
+        "qty": 4,
+        "unit": "st",
+        "label": "teentjes look"
+      },
+      {
+        "qty": 1,
+        "unit": "st",
+        "label": "rode paprika"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "rijpe avocado’s"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "label": "tomaatjes"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "limoenen"
+      },
+      {
+        "qty": 1,
+        "unit": "handvol",
+        "label": "verse koriander"
+      },
+      {
+        "type": "divider",
+        "label": "Vlees"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "label": "gemengd varkens-rundgehakt"
+      },
+      {
+        "type": "divider",
+        "label": "Zuivel"
+      },
+      {
+        "qty": 150,
+        "unit": "g",
+        "label": "geraspte cheddar"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "label": "zure room"
+      },
+      {
+        "type": "divider",
+        "label": "Voorraadkast"
+      },
+      {
+        "qty": 4,
+        "unit": "st",
+        "label": "grote tarwetortilla’s"
+      },
+      {
+        "qty": 150,
+        "unit": "g",
+        "label": "rijst (ongekookt)"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "label": "tomatenblokjes uit blik"
+      },
+      {
+        "qty": 1,
+        "unit": "blik",
+        "label": "kidneybonen"
+      },
+      {
+        "qty": 1,
+        "unit": "klein blik",
+        "label": "maïs"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "tomatenpuree"
+      },
+      {
+        "qty": 2,
+        "unit": "el",
+        "label": "olijfolie (+ extra om te bakken)"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "jalapeños (optioneel)"
+      },
+      {
+        "type": "divider",
+        "label": "Kruiden & specerijen"
+      },
+      {
+        "qty": 2,
+        "unit": "tl",
+        "label": "komijnpoeder"
+      },
+      {
+        "qty": 2,
+        "unit": "tl",
+        "label": "gerookt paprikapoeder"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "oregano"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "chilipoeder"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "ongezoet cacaopoeder"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "peper en zout naar smaak"
+      }
+    ],
+    "miseEnPlace": true,
+    "prepIngredients": [
+      {
+        "type": "divider",
+        "label": "Kommetje 1 — ui & paprika"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "witte uien, fijngesnipperd"
+      },
+      {
+        "qty": 1,
+        "unit": "st",
+        "label": "rode paprika, in blokjes"
+      },
+      {
+        "type": "divider",
+        "label": "Apart — look & gehakt"
+      },
+      {
+        "qty": 3,
+        "unit": "st",
+        "label": "teentjes look, fijngehakt"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "label": "gemengd varkens-rundgehakt (in de frigo)"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "olijfolie"
+      },
+      {
+        "type": "divider",
+        "label": "Kommetje 2 — specerijen"
+      },
+      {
+        "qty": 2,
+        "unit": "tl",
+        "label": "komijnpoeder"
+      },
+      {
+        "qty": 2,
+        "unit": "tl",
+        "label": "gerookt paprikapoeder"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "oregano"
+      },
+      {
+        "qty": 0.5,
+        "unit": "tl",
+        "label": "chilipoeder"
+      },
+      {
+        "type": "divider",
+        "label": "Apart — tomatenpuree"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "tomatenpuree"
+      },
+      {
+        "type": "divider",
+        "label": "Kom 3 — tomaat, bonen, maïs & cacao"
+      },
+      {
+        "qty": 400,
+        "unit": "g",
+        "label": "tomatenblokjes"
+      },
+      {
+        "qty": 1,
+        "unit": "blik",
+        "label": "kidneybonen, uitgelekt"
+      },
+      {
+        "qty": 1,
+        "unit": "klein blik",
+        "label": "maïs, uitgelekt"
+      },
+      {
+        "qty": 1,
+        "unit": "tl",
+        "label": "ongezoet cacaopoeder"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "peper en zout naar smaak"
+      },
+      {
+        "type": "divider",
+        "label": "Apart — limoenrijst"
+      },
+      {
+        "qty": 150,
+        "unit": "g",
+        "label": "rijst (ongekookt)"
+      },
+      {
+        "qty": 1,
+        "unit": "st",
+        "label": "limoen (sap)"
+      },
+      {
+        "qty": 1,
+        "unit": "handvol",
+        "label": "verse koriander, fijngehakt"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "zout naar smaak"
+      },
+      {
+        "type": "divider",
+        "label": "Kom 4 — guacamole (avocado pas vlak voor het mengen prakken)"
+      },
+      {
+        "qty": 2,
+        "unit": "st",
+        "label": "rijpe avocado’s"
+      },
+      {
+        "qty": 1,
+        "unit": "st",
+        "label": "teentje look, fijngehakt"
+      },
+      {
+        "qty": 0.5,
+        "unit": "st",
+        "label": "witte ui, fijngesnipperd"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "label": "tomaatjes, fijngesnipperd"
+      },
+      {
+        "qty": 1,
+        "unit": "el",
+        "label": "olijfolie"
+      },
+      {
+        "qty": 1,
+        "unit": "st",
+        "label": "limoen (sap, naar smaak)"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "zout naar smaak"
+      },
+      {
+        "type": "divider",
+        "label": "Apart — burrito’s samenstellen"
+      },
+      {
+        "qty": 4,
+        "unit": "st",
+        "label": "grote tarwetortilla’s"
+      },
+      {
+        "qty": 150,
+        "unit": "g",
+        "label": "geraspte cheddar"
+      },
+      {
+        "qty": 100,
+        "unit": "g",
+        "label": "zure room"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "jalapeños (optioneel)"
+      },
+      {
+        "qty": null,
+        "unit": "",
+        "label": "olie om te bakken"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Mise-en-place",
+        "lines": [
+          "Snipper de ui en look en verdeel over de chili en guacamole. Snij de paprika en tomaatjes.",
+          "Zet de kommetjes klaar. Hou het gehakt en de gekoelde toppings apart in de frigo."
+        ]
+      },
+      {
+        "title": "Bak de chili",
+        "lines": [
+          "Fruit kommetje 1 in olijfolie tot zacht. Voeg de look voor de chili toe en bak kort mee.",
+          "Voeg het gemengde gehakt toe en bak mooi bruin en volledig gaar.",
+          "Roer kommetje 2 en de tomatenpuree erdoor en bak kort mee."
+        ]
+      },
+      {
+        "title": "Laat inkoken",
+        "lines": [
+          "Voeg kom 3 toe.",
+          "Laat 25–35 min zonder deksel zachtjes pruttelen tot de chili mooi dik is.",
+          "Proef en kruid bij met peper en zout."
+        ]
+      },
+      {
+        "title": "Maak de limoenrijst",
+        "lines": [
+          "Kook ondertussen de rijst volgens de verpakking.",
+          "Meng met limoensap, fijngehakte koriander en zout."
+        ]
+      },
+      {
+        "title": "Maak de guacamole",
+        "lines": [
+          "Prak de avocado’s grof.",
+          "Meng met de look, fijngesnipperde ui en tomaatjes, olijfolie, limoensap en zout.",
+          "Proef en stuur bij."
+        ]
+      },
+      {
+        "title": "Vul & rol",
+        "lines": [
+          "Verwarm de tortilla’s kort zodat ze soepel worden.",
+          "Beleg het midden met rijst, chili, cheddar, guacamole, zure room en eventueel jalapeños.",
+          "Vouw de zijkanten naar binnen en rol strak op."
+        ]
+      },
+      {
+        "title": "Bak krokant",
+        "lines": [
+          "Verhit een klein beetje olie in een pan.",
+          "Bak eerst met de naad naar beneden, daarna aan de andere kant tot goudbruin en krokant.",
+          "Serveer met de resterende guacamole."
+        ]
+      }
+    ],
+    "notes": "Voor 4 grote burrito’s. Laat de chili goed inkoken en vul de tortilla’s niet te royaal, anders zijn ze lastig op te rollen. De guacamole is de toevoeging voor de volgende keer."
+  },
+  {
     "slug": "wontonsoep-met-varkensdumplings",
     "kicker": "Soep",
     "type": [
